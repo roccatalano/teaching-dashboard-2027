@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Year 11 Physics 2027 · Unit 1 planner (Cambridge)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+:root{--bg:#0f1b2d;--panel:#16243a;--card:#1d2e48;--line:#2a3d5c;--ink:#e8eef8;--mut:#9fb0c8;
+--a1:#ffb347;--a2:#6fd3a8;--a3:#7aa8ff;--prac:#c58bff;--sac:#ff6b7a;--rev:#ffd166;--cfat:#5ce1e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif}
+header{padding:22px 28px 10px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px;justify-content:space-between}
+h1{font:700 26px 'Space Grotesk',sans-serif;margin:0}h1 span{color:var(--mut);font-weight:500}
+.stats{display:flex;gap:10px;flex-wrap:wrap}.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:12px;color:var(--mut)}.stat b{color:var(--ink);font-size:16px;display:block}
+nav{display:flex;gap:6px;padding:0 28px;border-bottom:1px solid var(--line)}
+nav button{background:none;border:0;color:var(--mut);font:600 14px Inter;padding:10px 14px;cursor:pointer;border-bottom:3px solid transparent}
+nav button.on{color:var(--ink);border-color:var(--a1)}
+main{padding:20px 28px 60px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-bottom:14px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.week{display:grid;grid-template-columns:70px repeat(3,1fr);gap:8px;margin-bottom:8px}
+.wk{font:700 13px 'Space Grotesk';color:var(--mut);padding-top:10px}
+.cell{background:var(--card);border-radius:10px;border-left:5px solid var(--line);padding:9px 11px;cursor:pointer;transition:.15s;min-height:62px}
+.cell:hover{transform:translateY(-1px);background:#233759}
+.cell .t{font-weight:600}.cell .m{font-size:12px;color:var(--mut)}
+.tag{display:inline-block;font-size:11px;font-weight:600;border-radius:5px;padding:0 6px;margin-right:4px}
+.aos1{border-left-color:var(--a1)}.aos2{border-left-color:var(--a2)}.aos3{border-left-color:var(--a3)}
+.type-prac{border-left-color:var(--prac)}.type-sac{border-left-color:var(--sac)}.type-review{border-left-color:var(--rev)}
+.tg-prac{background:#3b2a55;color:var(--prac)}.tg-sac{background:#4d2430;color:var(--sac)}.tg-review{background:#4a3f1c;color:var(--rev)}.tg-cfat{background:#173f45;color:var(--cfat)}.tg-sec{background:#26385a;color:var(--ink)}
+.band{font:700 13px 'Space Grotesk';margin:18px 0 8px;color:var(--mut);letter-spacing:.04em;text-transform:uppercase}
+/* drawer */
+#ov{position:fixed;inset:0;background:#0008;display:none}#ov.on{display:block}
+#dr{position:fixed;top:0;right:0;height:100%;width:min(980px,100%);background:var(--panel);overflow:auto;transform:translateX(100%);transition:.2s;padding:24px 28px 60px;border-left:1px solid var(--line)}
+#dr.on{transform:none}#dr .x{position:sticky;top:0;float:right;background:var(--card);border:0;color:var(--ink);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:16px}
+#dr h2{font:700 22px 'Space Grotesk';margin:4px 0 2px}
+h3{font:600 12px Inter;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:16px 0 6px}
+.cols{display:grid;grid-template-columns:1fr 1.15fr;gap:22px}@media(max-width:800px){.cols{grid-template-columns:1fr}.week{grid-template-columns:1fr}.wk{padding:0}}
+ul{margin:0;padding-left:18px}li{margin:2px 0}
+.box{background:var(--card);border-radius:10px;padding:10px 12px;margin-top:8px}
+.box.prac{border-left:4px solid var(--prac)}.box.cfat{border-left:4px solid var(--cfat)}.box.teach{border-left:4px solid var(--sac)}
+.path{display:block;font-size:11px;color:var(--mut);word-break:break-all}
+.steps{list-style:none;padding:0}.steps li{display:grid;grid-template-columns:62px 1fr;gap:10px;background:var(--card);border-radius:10px;padding:8px 10px;margin:6px 0}
+.steps li li{display:list-item;background:none;padding:0;margin:3px 0}.steps .tm{font:700 13px 'Space Grotesk';color:var(--a1)}.steps .tm span{display:block;font:400 11px Inter;color:var(--mut)}
+.ph{font-size:11px;font-weight:600;text-transform:uppercase;color:var(--cfat)}
+.q{white-space:pre-line;font-size:13px;margin:4px 0 8px}.q .src{display:block;font-size:11px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600;font-size:12px}
+.chap{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:12px}
+.chap h4{margin:0 0 6px;font:700 16px 'Space Grotesk'}
+.note{background:#2b2a1a;border:1px solid #5a5226;border-radius:10px;padding:10px 14px;margin-bottom:16px;font-size:13px}
+.bar{height:8px;background:var(--line);border-radius:5px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--prac)}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Year 11 Physics 2027 <span>· Unit 1 planner</span></h1>
+  <div style="color:var(--mut)">Cambridge VCE Physics Units 1&amp;2 · 16 weeks · 3 × 79-min lessons a week · lesson 3 is the prac</div></div>
+  <div class="stats" id="stats"></div>
+</header>
+<nav id="tabs"></nav>
+<main id="main"></main>
+<div id="ov"></div><aside id="dr"></aside>
+<script>
+const TABS=[['weeks','Week by week'],['chapters','By chapter'],['pracs','Pracs'],['assess','CFATs & SACs']];
+let D,tab=localStorage.getItem('p11tab')||'weeks';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const aosN=l=>(l.aos||'').match(/AoS(\d)/)?.[1]||'';
+const res=a=>a?.length?'<ul>'+a.map(r=>`<li>${esc(r.label)}${r.path?`<span class="path">${esc(r.path)}</span>`:''}</li>`).join('')+'</ul>':'<div class="path">None</div>';
+const list=a=>a?.length?'<ul>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'';
+function tags(l){let t='';
+  if(l.type=='lesson')t+=`<span class="tag tg-sec">${esc(l.section)}${l.part?' · '+esc(l.part.replace(l.section+' ','')):''}</span>`;
+  if(l.type=='prac')t+=`<span class="tag tg-prac">Prac ${esc(l.prac.code)}</span>`;
+  if(l.type=='sac')t+=`<span class="tag tg-sac">${l.title.startsWith('SAC')?'SAC':'Exam'}</span>`;
+  if(l.type=='review')t+=`<span class="tag tg-review">Review</span>`;
+  if(l.cfat)t+=`<span class="tag tg-cfat">${esc(l.cfat.id)}</span>`;return t}
+function cell(l){return `<div class="cell aos${aosN(l)} type-${l.type}" onclick="openL('${l.id}')"><div>${tags(l)}</div><div class="t">${esc(l.title)}</div><div class="m">L${l.lesson} · ${esc(l.aos)}</div></div>`}
+function stats(){const L=D.lessons,p=L.filter(l=>l.type=='prac');
+  document.getElementById('stats').innerHTML=[['Lessons',L.length],['Theory',L.filter(l=>l.type=='lesson').length],['Pracs',p.length+' · '+(p.length*79/60).toFixed(1)+' h'],['CFATs',D.cfats.length],['SACs',3]].map(([k,v])=>`<div class="stat"><b>${v}</b>${k}</div>`).join('')}
+function weeks(){let h=`<div class="legend"><span><i style="background:var(--a1)"></i>AoS 1 Light and heat</span><span><i style="background:var(--a2)"></i>AoS 2 Nuclear</span><span><i style="background:var(--a3)"></i>AoS 3 Electricity</span><span><i style="background:var(--prac)"></i>Prac</span><span><i style="background:var(--rev)"></i>Review / revision</span><span><i style="background:var(--sac)"></i>SAC / exam</span></div>`;
+  for(let w=1;w<=16;w++){const L=D.lessons.filter(l=>l.week==w);h+=`<div class="week"><div class="wk">Week ${w}</div>${L.map(cell).join('')}</div>`}return h}
+function chapters(){let h='';for(const a of D.aosList){h+=`<div class="band">${esc(a.code)} · ${esc(a.title)}</div><div class="path" style="margin-bottom:8px">${esc(a.outcome)}</div>`;
+  for(const c of D.chapters.filter(c=>c.aos==a.code)){const L=D.lessons.filter(l=>l.chapter==c.n);
+    h+=`<div class="chap"><h4>Chapter ${c.n} ${esc(c.title)}</h4><table><tr><th>Section</th><th>Pages</th><th>Lessons</th></tr>${c.sections.map(s=>`<tr><td><b>${s.code}</b> ${esc(s.title)}</td><td>${s.pages}</td><td>${L.filter(l=>l.section==s.code).map(l=>`<a href="#" onclick="openL('${l.id}');return false" style="color:var(--a1)">W${l.week} L${l.lesson}${l.type=='prac'?' (prac)':''}</a>`).join(', ')}</td></tr>`).join('')}</table>
+    <div class="path" style="margin-top:6px">CFAT: ${D.cfats.filter(x=>x.chapter==c.n).map(x=>`${x.id} in Week ${x.week}`).join('')}</div></div>`}}
+  return h}
+function pracs(){const P=D.lessons.filter(l=>l.type=='prac'),hrs=P.length*79/60;
+  return `<div class="note">VCE requires at least 15 hours of practical work across Unit 1. Planned: <b>${P.length} pracs × 79 min = ${hrs.toFixed(1)} h</b>. Logbook required and regularly sighted.<div class="bar"><i style="width:${Math.min(100,hrs/15*100)}%"></i></div></div>
+  <table><tr><th>Week</th><th>Code</th><th>Practical</th><th>AoS</th><th>File</th></tr>${P.map(l=>`<tr onclick="openL('${l.id}')" style="cursor:pointer"><td>${l.week}</td><td><b>${esc(l.prac.code)}</b></td><td>${esc(l.title)}</td><td>${esc(l.aos)}</td><td class="path">${esc(l.prac.student.path)}</td></tr>`).join('')}</table>`}
+function assess(){const A=D.assessment;
+  let h=`<div class="band">CFATs (one per Cambridge chapter, from the chapter tests)</div><table><tr><th>CFAT</th><th>Chapter</th><th>Sections</th><th>When</th><th>Source</th></tr>${D.cfats.map(c=>`<tr onclick="openL('${c.lesson}')" style="cursor:pointer"><td><b>${c.id}</b></td><td>${esc(c.title)}</td><td>${c.covers.join(', ')}</td><td>Week ${c.week}</td><td>${esc(c.file.label)}<span class="path">${esc(c.file.path)}</span></td></tr>`).join('')}</table>`;
+  h+=`<div class="band">SACs (Outcomes 1–3)</div>`;
+  for(const x of A.aos)h+=`<div class="chap"><h4>${esc(x.aos)} · ${esc(x.title)}</h4><div class="path">${esc(x.outcome)}</div><div style="margin-top:6px">When: <b>Week ${x.when.week}</b> (lesson ${x.when.lesson}) · ${esc(x.task)}</div>
+   <div class="cols"><div><h3>Practice</h3>${res(x.practice)}</div><div><h3>Models for writing the SAC</h3>${res(x.models)}<h3>To do</h3>${list(x.gaps)}</div></div></div>`;
+  for(const e of A.exams)h+=`<div class="chap"><h4>${esc(e.name)}</h4><div>${esc(e.covers)} · ${esc(e.when)}</div><h3>Practice</h3>${res(e.practice)}</div>`;
+  h+=`<div class="band">VCAA rules</div>${list(A.rules)}`;return h}
+function openL(id){const l=D.lessons.find(x=>x.id==id),q=l.sequence||{};let t=0;
+  const left=`${l.read?`<h3>Read</h3><div>${esc(l.read)}</div>`:''}
+   ${l.successCriteria?`<h3>Success criteria (Cambridge checklist)</h3>${l.successCriteria.map(g=>list(g.items)).join('')}`:''}
+   ${l.keyKnowledge?.length?`<h3>Study Design key knowledge</h3>${list(l.keyKnowledge)}`:''}
+   ${l.prac?`<div class="box prac"><b>Prac ${esc(l.prac.code)}: ${esc(l.prac.title)}</b>${res([l.prac.student])}<div class="path">Logbook: date, aim, risks, method, raw data, analysis, reflection.</div></div>`:''}
+   ${l.cfat?`<div class="box cfat"><b>${esc(l.cfat.id)} · ${esc(l.cfat.title)}</b><div class="path">${esc(l.cfat.format)} · covers ${l.cfat.covers.join(', ')}</div><div style="font-size:13px;margin-top:4px">${esc(l.cfat.plan)}</div>${res([l.cfat.file])}</div>`:''}
+   ${l.questions?.length?`<h3>Questions</h3>${list(l.questions)}`:''}
+   ${l.resources?.length?`<h3>Resources</h3>${res(l.resources)}`:''}
+   ${l.teacher?.length||l.prac?`<div class="box teach"><b>Teacher only</b>${res(l.teacher||l.prac.teacher)}</div>`:''}
+   ${l.note?`<h3>Note</h3><div>${esc(l.note)}</div>`:''}`;
+  const right=`<h3 style="margin-top:0">Guided 79-minute sequence</h3>
+   ${q.goals?`<div class="box"><b>Learning goals: I can…</b>${list(q.goals)}</div>`:''}
+   <ul class="steps">${(q.steps||[]).map(s=>{const a=t;t+=s.min;return `<li><div class="tm">${a}–${t}<span>${s.min} min</span></div><div><div class="ph">${esc(s.phase)}</div><b>${esc(s.title)}</b><div style="font-size:13px">${esc(s.detail)}</div>
+    ${s.phase=='Do-now'&&q.doNow?.length?q.doNow.map(x=>`<div class="q"><b>${esc(x.when)}:</b> ${esc(x.q)}<span class="src">${esc(x.note)}</span></div>`).join(''):''}
+    ${s.phase=='Guided practice'&&q.weRefs?.length?'<ul>'+q.weRefs.map(x=>`<li><b>Worked example ${esc(x.n)}</b> ${esc(x.label)} <span class="path" style="display:inline">p. ${x.page}</span></li>`).join('')+'</ul>':''}
+    ${s.phase=='Exit ticket'&&q.exitQs?.length?q.exitQs.map(x=>`<div class="q"><span class="src">${esc(x.note)}</span>${esc(x.q)}</div>`).join(''):''}
+    ${s.resource?`<div class="path">${esc(s.resource)}</div>`:''}</div></li>`}).join('')}</ul>`;
+  const dr=document.getElementById('dr');
+  dr.innerHTML=`<button class="x" onclick="closeL()">✕</button><div>${tags(l)}</div><h2>${esc(l.title)}</h2><div style="color:var(--mut)">Week ${l.week} · Lesson ${l.lesson} · ${esc(l.aos)} ${esc(l.aosTitle)}</div><div class="cols"><div>${left}</div><div>${right}</div></div>`;
+  dr.classList.add('on');document.getElementById('ov').classList.add('on');dr.scrollTop=0;math(dr);history.replaceState(null,'','#'+id)}
+function closeL(){document.getElementById('dr').classList.remove('on');document.getElementById('ov').classList.remove('on');history.replaceState(null,'',' ')}
+document.getElementById('ov').onclick=closeL;document.addEventListener('keydown',e=>e.key=='Escape'&&closeL());
+function math(el){window.renderMathInElement&&renderMathInElement(el,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})}
+function render(){document.getElementById('tabs').innerHTML=TABS.map(([k,v])=>`<button class="${k==tab?'on':''}" onclick="tab='${k}';localStorage.setItem('p11tab',tab);render()">${v}</button>`).join('');
+  const m=document.getElementById('main');m.innerHTML=({weeks,chapters,pracs,assess})[tab]();math(m)}
+fetch('../classes/physics-11.json').then(r=>r.json()).then(j=>{D=j;stats();render();if(location.hash.length>1)openL(location.hash.slice(1))});
+</script>
+</body>
+</html>

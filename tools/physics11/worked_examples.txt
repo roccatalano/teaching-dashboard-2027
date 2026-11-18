@@ -1,0 +1,47 @@
+1|8|Worked example 1A–1 Period and frequency of a wave
+1|21|Worked example 1C–1 Wavelength of light in a medium
+1|24|Worked example 1C–2 Application of Snell’s law
+1|27|Worked example 1C–3 Partial internal reflection and refraction
+1|29|Worked example 1C–4 Critical angle calculation
+1|34|Worked example 1C–5 Application of total internal reflection
+2|14|Worked example 2A–1 Thermal energy change in water
+2|18|Worked example 2A–2 Energy in phase change of water
+2|19|Worked example 2A–3 Application to cooling a drink
+2|24|Worked example 2B–1 Peak wavelength of a human
+2|26|Worked example 2B–2 Peak wavelength emitted by Earth
+3|15|Worked example 3A–1 Binding energy in oxygen
+3|23|Worked example 3B–1 Energy of an α-particle
+3|36|Worked example 3C–1 Half-life of carbon
+3|39|Worked example 3C–2 Half-life of cobalt-60
+3|54|Worked example 3E–1 Radiation dose
+4|8|Worked example 4A–1 Mass conversion
+4|18|Worked example 4A–2 Energy of a nuclear bomb
+4|30|Worked example 4B–1 Energy of nuclear fusion
+4|31|Worked example 4B–2 Energy of nuclear fission
+5|14|Worked example 5A–1 Circuits
+5|18|Worked example 5A–2 Electrical charge from current
+5|27|Worked example 5B–1 Potential difference in a battery
+5|37|Worked example 5B–2 Electrical energy of appliances
+5|47|Worked example 5C–1 Applying Ohm’s law to a car headlight
+5|47|Worked example 5C–2 Current in a light bulb
+5|48|Worked example 5C–3 Meter readings in a circuit
+5|50|Worked example 5C–4 Ohm’s law for series resistance
+5|52|Worked example 5C–5 Using a potential divider
+5|61|Worked example 5D–1 Resistance in parallel
+5|63|Worked example 5D–2 Resistance in parallel and series
+5|66|Worked example 5D–3 Graphical approach to series resistance
+5|67|Worked example 5D–4 Graphical approach to parallel resistance
+5|77|Worked example 5E–1 Power in a kettle
+5|78|Worked example 5E–2 Power in a stove
+5|79|Worked example 5E–3 Power in a light bulb
+5|80|Worked example 5E–4 Comparing power consumption
+5|82|Worked example 5E–5 Power loss due to resistance
+5|82|Worked example 5E–6 Resistance from power consumption
+5|83|Worked example 5E–7 Power loss in series and parallel
+6|12|Worked example 6A–1 Potentiometer
+6|13|Worked example 6A–2 Rheostat or variable resistor
+6|16|Worked example 6A–3 LDR circuit
+6|18|Worked example 6A–4 Thermistor circuit
+6|27|Worked example 6B–1 Using kilowatt-hours
+6|31|Worked example 6B–2 Power consumption in kW h
+6|32|Worked example 6B–3 Cost of running appliances

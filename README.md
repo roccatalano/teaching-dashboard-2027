@@ -4,7 +4,8 @@ Static dashboard: one tab per class (week rows, 3 lesson cards each) plus a Sche
 
 - `index.html`: the dashboard
 - `classes/<class>.json`: lesson data per class
-- `tools/`: scripts that built `physics-11.json` from the Pearson Heinemann Physics 11 sample teaching plans
+- `physics/index.html`: standalone Year 11 Physics Unit 1 planner (week by week, by chapter, pracs, CFATs & SACs). Reads `classes/physics-11.json`.
+- `tools/physics11/build_cambridge_unit1.py`: builds `classes/physics-11.json` from the Cambridge VCE Physics Units 1&2 resources (Nov 2026: the school uses Cambridge, not Pearson). The old Pearson scripts in `tools/` are kept for reference only; don't run them.
 
 Tick-offs and notes currently save in the browser (localStorage).
 

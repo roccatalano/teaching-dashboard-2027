@@ -1,0 +1,126 @@
+{
+ "1B": [
+  "identify all electromagnetic waves as transverse waves travelling at the same speed, c, in a vacuum as distinct from mechanical waves that require a medium to propagate",
+  "describe electromagnetic radiation emitted from the Sun as mainly ultraviolet, visible and infrared",
+  "compare the wavelength and frequencies of different regions of the electromagnetic spectrum, including radio, microwave, infrared, visible, ultraviolet, x-ray and gamma, and compare the different uses each has in society"
+ ],
+ "1A": [
+  "identify the amplitude, wavelength, period and frequency of waves",
+  "calculate the wavelength, frequency, period and speed of travel of waves using: $\\lambda = \\frac{v}{f} = vT$",
+  "explain the wavelength of a wave as a result of the velocity (determined by the medium through which it travels) and the frequency (determined by the source)"
+ ],
+ "1C": [
+  "investigate and analyse theoretically and practically the behaviour of waves including:",
+  "refraction using Snell’s Law: n₁ sin(θ₁) = n₂ sin(θ₂) and n₁v₁ = n₂v₂",
+  "total internal reflection and critical angle including applications: n₁ sin(θ_(c)) = n₂ sin(90º)",
+  "investigate and explain theoretically and practically colour dispersion in prisms and lenses with reference to refraction of the components of white light as they pass from one medium to another",
+  "explain the formation of optical phenomena: rainbows; mirages",
+  "investigate light transmission through optical fibres for communication"
+ ],
+ "2A": [
+  "convert between Celsius and kelvin scales",
+  "describe temperature with reference to the average translational kinetic energy of the atoms and molecules within a system:",
+  "distinguish between conduction, convection and radiation with reference to heat transfers within and between systems",
+  "explain why cooling results from evaporation using a simple kinetic energy model",
+  "investigate and analyse theoretically and practically the energy required to:",
+  "raise the temperature of a substance: Q = mcΔT",
+  "change the state of a substance: Q = mL"
+ ],
+ "2B": [
+  "calculate the peak wavelength of the radiated electromagnetic radiation using Wien’s Law: λmaxT = constant",
+  "compare the total energy across the electromagnetic spectrum emitted by objects at different temperatures",
+  "apply concepts of energy transfer, energy transformation, temperature change and change of state to climate change and global warming."
+ ],
+ "3A": [
+  "explain nuclear stability with reference to the forces in the nucleus including electrostatic forces, the strong nuclear force and the weak nuclear force",
+  "compare the processes of nuclear fusion and nuclear fission",
+  "explain, using a binding energy curve, why both fusion and fission are reactions that release energy"
+ ],
+ "3C": [
+  "model radioactive decay as random decay with a particular half-life, including mathematical modelling with reference to whole half-lives"
+ ],
+ "3B": [
+  "describe the properties of α, β-, β+ and γ radiation",
+  "explain nuclear transformations using decay equations involving α, β-, β+ and γ radiation"
+ ],
+ "3D": [
+  "analyse decay series diagrams with reference to type of decay and stability of isotopes"
+ ],
+ "3E": [
+  "explain the effects of α, β and γ radiation on humans, including:",
+  "different capacities to cause cell damage",
+  "short- and long-term effects of low and high doses",
+  "ionising impacts of radioactive sources outside and inside the body",
+  "calculations of absorbed dose (gray), equivalent dose (sievert) and effective dose (sievert)",
+  "evaluate the use of medical radioisotopes in therapy including the effects on healthy and damaged tissues and cells"
+ ],
+ "4A": [
+  "explain, qualitatively, nuclear energy as energy resulting from the conversion of mass",
+  "explain fission chain reactions including:",
+  "the effect of mass and shape on criticality",
+  "neutron absorption and moderation"
+ ],
+ "4B": [
+  "compare the processes of nuclear fusion and nuclear fission",
+  "explain, using a binding energy curve, why both fusion and fission are reactions that release energy"
+ ],
+ "4C": [
+  "investigate the viability of nuclear energy as an energy source for Australia."
+ ],
+ "5A": [
+  "apply concepts of charge (Q), electric current (I), potential difference (V), energy (E) and power (P), in electric circuits",
+  "analyse and evaluate different analogies used to describe electric current and potential difference",
+  "investigate and analyse theoretically and practically electric circuits using the relationships: $$I = \\frac{\\mathcal{Q}}{t},\\ V = \\frac{E}{\\mathcal{Q}},P = \\frac{E}{t} = VI$$",
+  "justify the use of selected meters (ammeter, voltmeter, multimeter) in circuits"
+ ],
+ "5B": [
+  "apply concepts of charge (Q), electric current (I), potential difference (V), energy (E) and power (P), in electric circuits",
+  "analyse and evaluate different analogies used to describe electric current and potential difference",
+  "investigate and analyse theoretically and practically electric circuits using the relationships: $$I = \\frac{\\mathcal{Q}}{t},\\ V = \\frac{E}{\\mathcal{Q}},P = \\frac{E}{t} = VI$$",
+  "justify the use of selected meters (ammeter, voltmeter, multimeter) in circuits"
+ ],
+ "6B": [
+  "apply concepts of charge (Q), electric current (I), potential difference (V), energy (E) and power (P), in electric circuits",
+  "apply the kilowatt-hour (kW h) as a unit of energy",
+  "model household (AC) electrical systems as simple direct current (DC) circuits",
+  "compare power transfers in series and parallel circuits",
+  "explain why the circuits in homes are mostly parallel circuits",
+  "model household electricity connections as a simple DC circuit comprising fuses, switches, circuit breakers, loads and earth"
+ ],
+ "5E": [
+  "apply concepts of charge (Q), electric current (I), potential difference (V), energy (E) and power (P), in electric circuits",
+  "investigate and analyse theoretically and practically electric circuits using the relationships: $$I = \\frac{\\mathcal{Q}}{t},\\ V = \\frac{E}{\\mathcal{Q}},P = \\frac{E}{t} = VI$$",
+  "compare power transfers in series and parallel circuits",
+  "explain why the circuits in homes are mostly parallel circuits"
+ ],
+ "5C": [
+  "model resistance in series and parallel circuits using:",
+  "current versus potential difference (I–V ) graphs",
+  "resistance as the potential difference to current ratio, including R = constant for ohmic devices",
+  "equivalent resistance in arrangements in",
+  "series: R_(equivalent) = R₁ + R₂ + ... + R_(n) and",
+  "parallel: $\\frac{1}{R_{equivalent}} = \\frac{1}{R_{1}} + \\frac{1}{R_{2}} +$ …$+ \\frac{1}{R_{n}}\\ \\ $",
+  "calculate and analyse the equivalent resistance of circuits comprising parallel and series resistance",
+  "analyse circuits comprising voltage dividers"
+ ],
+ "5D": [
+  "model resistance in series and parallel circuits using:",
+  "current versus potential difference (I–V ) graphs",
+  "resistance as the potential difference to current ratio, including R = constant for ohmic devices",
+  "equivalent resistance in arrangements in",
+  "series: R_(equivalent) = R₁ + R₂ + ... + R_(n) and",
+  "parallel: $\\frac{1}{R_{equivalent}} = \\frac{1}{R_{1}} + \\frac{1}{R_{2}} +$ …$+ \\frac{1}{R_{n}}\\ \\ $",
+  "calculate and analyse the equivalent resistance of circuits comprising parallel and series resistance",
+  "analyse circuits comprising voltage dividers"
+ ],
+ "6A": [
+  "investigate and apply theoretically and practically concepts of current, resistance, potential difference (voltage drop) and power to the operation of electronic circuits comprising resistors, light bulbs, diodes, thermistors, light dependent resistors (LDRs), light-emitting diodes (LEDs) and potentiometers (quantitative analysis restricted to use of $I = \\frac{V}{R}$ and P = VI)",
+  "investigate practically the operation of simple circuits containing resistors, variable resistors, diodes and other non-ohmic devices",
+  "describe energy transfers and transformations with reference to resistors, light bulbs, diodes, thermistors, light dependent resistors (LDRs), light-emitting diodes (LEDs) and potentiometers in common devices"
+ ],
+ "6C": [
+  "model household electricity connections as a simple DC circuit comprising fuses, switches, circuit breakers, loads and earth",
+  "compare the operation of safety devices including fuses, circuit breakers and residual current devices (RCDs)",
+  "describe the causes, effects and first aid treatment of electric shock and identify the approximate danger thresholds for current and duration"
+ ]
+}

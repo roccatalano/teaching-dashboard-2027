@@ -158,18 +158,19 @@ function cfatBox(c){return `<details class="cfatbox"><summary><b>${esc(c.id)}</b
   <div class="meta" style="margin-top:8px"><span>Covers ${esc(c.covers.join(', '))}</span></div>
   <div style="font-size:13px;margin-top:4px">${esc(c.plan)}</div><h3>Sources</h3>${list(c.sources)}</details>`}
 function pracBox(p){
-  return `<div class="pracbox"><div class="meta"><span>THIS WEEK’S PRAC</span><span class="src src-pearson">${esc(p.kind)}${p.code?' '+esc(p.code):''}</span></div>
+  return `<div class="pracbox"><div class="meta"><span>THIS WEEK’S PRAC</span><span class="src src-cambridge">${esc(p.kind)}${p.code?' '+esc(p.code):''}</span></div>
     <div class="ttl">${esc(p.title)}</div>
     ${p.student?`<h3>For students</h3>${res([p.student,...(p.extra?[p.extra.student]:[])])}`:''}
     ${p.teacher&&p.teacher.length?`<h3>Teacher</h3>${res([...p.teacher,...(p.extra?p.extra.teacher:[])])}`:''}
     <div class="sub" style="margin-top:6px">Logbook: date, aim, risks, method, raw data, analysis, reflection.</div></div>`}
 function pearsonPane(l){
   return `${l.read?`<h3>Read</h3><div>${esc(l.read)}</div>`:''}
-    ${l.questions?.length?`<h3>Student book questions</h3>${list(l.questions)}`:''}
+    ${l.questions?.length?`<h3>Questions</h3>${list(l.questions)}`:''}
+    ${l.resources?.length?`<h3>Resources</h3>${res(l.resources)}`:''}
     ${l.videos?.length?`<h3>Videos</h3>${res(l.videos)}`:''}
     ${l.experiments?.length&&l.type=='lesson'?`<h3>Optional online experiments (not in a prac slot)</h3>${res(l.experiments)}`:''}
-    ${l.otherPracs?.length?`<h3>Other Pearson pracs for this topic (not scheduled)</h3>${res(l.otherPracs)}`:''}
-    ${l.solutions?`<div class="teach"><h3>Teacher: answers</h3>${res([l.solutions])}</div>`:''}
+    ${l.otherPracs?.length?`<h3>Other pracs for this topic (not scheduled)</h3>${res(l.otherPracs)}`:''}
+    ${l.teacher?.length?`<div class="teach"><h3>Teacher only</h3>${res(l.teacher)}</div>`:l.solutions?`<div class="teach"><h3>Teacher: answers</h3>${res([l.solutions])}</div>`:''}
     ${l.note?`<h3>Note</h3><div>${esc(l.note)}</div>`:''}`}
 function seqPane(l){const q=l.sequence;
   if(!q)return `<div class="seqempty">Guided lesson sequence not written yet</div>`;
@@ -180,7 +181,7 @@ function seqPane(l){const q=l.sequence;
       <div class="stime">${st}–${t}<br><span>${s.min} min</span></div>
       <div><div class="sphase">${esc(s.phase)}</div><div class="stitle">${esc(s.title)}</div><div class="sdetail">${esc(s.detail)}</div>
       ${s.phase=='Do-now'&&q.doNow?.length?`<ul class="donow">${q.doNow.map(x=>`<li><b>${esc(x.when)}</b>${x.note?` <span class="sub">(${esc(x.note)})</span>`:''}<br>${esc(x.q)}</li>`).join('')}</ul>`:''}
-      ${s.phase=='Guided practice'&&q.weRefs?.length?`<ul class="donow">${q.weRefs.map(x=>`<li><b>Worked example ${esc(x.n)}</b> + Try yourself · ${esc(x.label)} <span class="sub">(SB p. ${x.page})</span></li>`).join('')}</ul>`:''}
+      ${s.phase=='Guided practice'&&q.weRefs?.length?`<ul class="donow">${q.weRefs.map(x=>`<li><b>Worked example ${esc(x.n)}</b> · ${esc(x.label)} <span class="sub">(p. ${x.page})</span> + parallel you try</li>`).join('')}</ul>`:''}
       ${s.phase=='Exit ticket'&&q.exitQs?.length?`<ol class="donow">${q.exitQs.map(x=>`<li><span class="sub">${esc(x.note)}</span><div style="white-space:pre-line">${esc(x.q)}</div></li>`).join('')}</ol>`:''}
       ${s.resource?`<div class="sres">${esc(s.resource)}</div>`:''}</div></li>`}).join('')}</ol>
     <h3>Vocabulary</h3><div class="vocab">${q.vocab.map(v=>`<span>${esc(v)}</span>`).join('')}</div>`}
@@ -241,14 +242,14 @@ function renderClass(c){
   typeset();
 }
 function taskList(arr,empty){if(!arr||!arr.length)return `<div class="empty">${empty}</div>`;
-  return '<ul>'+arr.map(t=>`<li>${link(t)} <span class="src src-pearson">${esc(t.source||'')}</span>${t.solutions?` <span class="sub">· ${link(t.solutions)}</span>`:' <span class="sub nosol">· no solutions</span>'}${t.path?`<span class="path" style="display:block;font-size:11px;color:var(--muted)">${esc(t.path)}</span>`:''}</li>`).join('')+'</ul>'}
+  return '<ul>'+arr.map(t=>`<li>${link(t)} <span class="src src-${(t.source||'').toLowerCase()}">${esc(t.source||'')}</span>${t.solutions?` <span class="sub">· ${link(t.solutions)}</span>`:' <span class="sub nosol">· no solutions</span>'}${t.path?`<span class="path" style="display:block;font-size:11px;color:var(--muted)">${esc(t.path)}</span>`:''}</li>`).join('')+'</ul>'}
 function renderAssessment(c){
   const a=data[c.id].assessment;
   let h=`<div class="unit">Assessment plan · ${esc(data[c.id].unitLabel||'Unit 1')}</div><div class="arules"><h3>The rules (${esc(a.rulesTitle||'VCE Physics Study Design')})</h3>${list(a.rules)}
     <details><summary>Suitable assessment task types</summary>${list(a.suitableTasks)}</details></div>`;
   for(const x of a.aos)h+=`<div class="acard"><div class="ahead"><div><b>${esc(x.aos)}</b> · ${esc(x.title)}</div><button class="goto" data-id="${x.when.id}">${esc(data[c.id].lessons.find(l=>l.id==x.when.id)?.weekLabel||'Week '+x.when.week)} · Lesson ${x.when.lesson}</button></div>
     <div class="agrid"><div><h3>Outcome</h3><p>${esc(x.outcome)}</p><h3>What students do</h3><p>${esc(x.task)}</p><div class="sub">Task type: ${esc(x.taskType)}</div>
-      ${x.pearsonNote?`<h3>Pearson</h3><p class="sub">${esc(x.pearsonNote)}</p>`:''}${x.gaps.length?`<h3>To do</h3><ul class="gaps">${x.gaps.map(g=>`<li>${esc(g)}</li>`).join('')}</ul>`:''}</div>
+      ${x.sourceNote?`<h3>Source</h3><p class="sub">${esc(x.sourceNote)}</p>`:''}${x.gaps.length?`<h3>To do</h3><ul class="gaps">${x.gaps.map(g=>`<li>${esc(g)}</li>`).join('')}</ul>`:''}</div>
     <div><h3>Practice</h3>${taskList(x.practice,'None yet')}<h3>Actual task</h3>${taskList(x.actual,'Not written yet')}<h3>Redemption</h3>${taskList(x.redemption,'Not written yet')}<h3>Models for writing the SAC</h3>${taskList(x.models,'None')}</div></div></div>`;
   for(const e of a.exams)h+=`<div class="acard"><div class="ahead"><div><b>${esc(e.name)}</b> · ${esc(e.covers)}</div><span class="sub">${esc(e.when)}</span></div>
     <div class="agrid"><div><h3>Practice</h3>${taskList(e.practice,'None yet')}</div><div><h3>Actual exam</h3>${taskList(e.actual,'Not written yet')}</div></div></div>`;

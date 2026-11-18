@@ -1,0 +1,106 @@
+1A.1 Recognise wave motion and give examples
+1A.2 Understand that wave motion transfers energy without transferring matter
+1A.3 Distinguish between transverse and longitudinal waves
+1A.4 Use amplitude (A), speed (v), frequency (f), period (T) and wavelength (λ) to describe the motion of waves
+1A.5 Explain the wavelength of a wave as a result of the velocity (determined by the medium through which it travels) and the frequency (determined by the source)
+1A.6 Solve numerical problems using: v = fλ, f = 1/T
+1B.1 Describe all electromagnetic waves as transverse vibrations of electric and magnetic fields that travel at speed, c, in a vacuum
+1B.2 Describe electromagnetic radiation emitted from the Sun as mainly UV, visible and IR
+1B.3 Recall approximate wavelength and frequency ranges of the radio, microwave, infrared, visible, ultraviolet, X-ray and gamma ray regions
+1B.4 Give examples of the different societal uses of regions of the electromagnetic spectrum from radio through to gamma rays
+1C.1 Use a ray model with wave crests to describe reflection and refraction of light
+1C.2 Define refractive index of transparent substances
+1C.3 Use the equation: n1v1 = n2v2
+1C.4 Carry out practical investigations involving Snell’s law
+1C.5 Apply Snell’s law to analyse qualitative and quantitative refraction situations of visible light
+1C.6 Qualitatively, using a ray model, explain the formation of images
+1C.7 Carry out practical investigations involving total and partial internal reflection
+1C.8 Apply Snell’s law to predict the critical angle at media interfaces
+1C.9 Carry out practical investigations involving dispersion of visible light
+1C.10 Qualitatively analyse situations involving dispersion of visible light in prisms and lenses
+1C.11 Qualitatively explain the formation of rainbows and mirages using a ray model of light
+1C.12 Apply Snell’s law to analyse qualitatively and quantitatively the operation of optical fibres for communication
+2A.1 Describe thermal energy as the sum of the random kinetic energy and potential energy of the atoms and molecules of an object or system
+2A.2 Understand that increases and decreases of temperature are related to increases and decreases of thermal energy in a system
+2A.3 Convert temperatures between Celsius and kelvin
+2A.4 Analyse qualitatively thermal energy transfers in terms of conduction, convection, radiation and evaporation using a particle model
+2A.5 Define specific heat capacity, c
+2A.6 Define specific latent heats of vaporisation (condensation) and fusion (melting), L
+2A.7 Carry out practical investigations involving changing the temperature or state of a substance
+2A.8 Analyse quantitatively the thermal energy changes associated with temperature and state changes
+2A.9 Use the equation Q = mcΔT to calculate the energy needed to raise the temperature of a substance
+2A.10 Use the equation Q = mL to calculate the energy needed to change the state of a substance
+2B.1 Describe the general features of a blackbody object
+2B.2 Use Wien’s law (λmaxT = 2.90 × 10–3 m K) to calculate the peak emitting wavelengths of objects modelled as blackbodies
+2B.3 Use graphical methods to compare total energy radiated by objects modelled as blackbodies
+2B.4 Identify the way concepts of thermal energy and electromagnetic radiation can help understanding of global warming and climate change
+3A.1 Know that nuclear stability depends on proton to neutron ratios
+3A.2 Understand the roles of the electrostatic force, the strong nuclear force and the weak nuclear force
+3A.3 Know that electrostatic forces on protons in the nucleus are extremely large repulsive forces
+3A.4 Know that the nucleus contains a short-range strong nuclear force that can overcome electrostatic repulsion forces
+3A.5 Know that the weak force explains the transformation of protons into neutrons and vice versa
+3A.6 Interpret the binding energy curve
+3B.1 Know the properties of α-, β–-, β+- and γ-radiation
+3B.2 Explain nuclear transformations using decay equations involving α-, β–-, β+- and γ-radiation
+3C.1 Understand the concept of half-life for radioactive sources
+3C.2 Determine the strength (activity) of radioactive sources after a whole number of half-lives have elapsed
+3D.1 Analyse radioactive isotope decay chains (e.g. U-238) and understand that a decay series is a sequence of stages a radioisotope passes through before eventually reaching a stable isotope
+3E.1 Explain effects of α-, β–-, β+- and γ-radiation on humans
+3E.2 Understand the different capacity of α-, β–-, β+- and γ-radiation to cause cell damage
+3E.3 Understand the short- and long-term effects of low and high doses of radiation
+3E.4 Understand the ionising impacts of external and internal radiation sources
+3E.5 Be able to calculate absorbed dose (gray), equivalent dose (sievert) and effective dose (sievert)
+3E.6 Evaluate the use of medical radioisotopes in therapy including the effects on healthy and damaged tissues and cells
+4A.1 Explain, qualitatively, nuclear energy as energy resulting from the conversion of mass to energy
+4A.2 Explain fission chain reactions
+4A.3 Discuss the effect of mass and shape on criticality in fission chain reactions
+4A.4 Discuss the role of neutron absorption and moderators in fission chain reactions
+4B.1 Compare and understand the processes of nuclear fusion and nuclear fission
+4B.2 Explain, using a binding energy curve, why fusion and fission are both nuclear reactions that release energy
+4C.1 Investigate and analyse the viability of nuclear energy as an energy source for Australia
+4C.2 Discuss the advantages and disadvantages of nuclear energy for Australia
+5A.1 Model a metal as having a sea of electrons free to move
+5A.2 Describe current in a metal in terms of drift velocity of negatively charged electrons
+5A.3 Use analogies to model charge and current in a circuit
+5A.4 Use circuit symbols to draw a circuit diagram from a given picture, practical simple circuit or description in words
+5A.5 Use an ammeter to measure current in a simple circuit; construct a circuit and a suitable circuit diagram to show the use of an ammeter
+5A.6 Apply the formula I = Q/t for calculations involving current, charge and time
+5B.1 Recall that separating positive and negative charges creates a potential difference, V, and requires an input of energy, E
+5B.2 Apply the formulas V = E/Q and E = VIt to calculate the energy supplied to a charge flowing in a circuit
+5B.3 Use analogies to model potential difference and current in a circuit
+5B.4 Use a voltmeter to measure potential difference in a simple circuit; construct a circuit and draw a suitable circuit diagram to show the role of an ammeter
+5B.5 Distinguish between the positioning of an ammeter (in series) and a voltmeter (in parallel) in a simple circuit
+5C.1 Construct a simple circuit to measure current and potential difference across an ohmic resistance; change potential difference and record data in a table of I vs V; plot or create I vs V graph
+5C.2 Recall that resistance is the ratio of potential difference to current, including R = constant for ohmic devices
+5C.3 Recognise that: the current flows continuously through resistors in a series circuit, without reducing; current is constant at all points in a series circuit
+5C.4 Recall that the potential difference drops across each resistance in a series circuit, as energy is converted to other forms: Vsupply = V1 + V2 + … + Vn
+5C.5 Recognise and calculate that equivalent resistance in a series circuit is the sum of each resistance: Requivalent = R1 + R2 + … + Rn
+5C.6 Calculate the potential difference output of a potential divider, Vout, given the ratio of resistances and the supply voltage
+5D.1 Recognise a parallel circuit as one with junctions, where the current takes more than one path around the circuit
+5D.2 Recall that the current flows continuously through resistors without reducing, but splits at the junctions in a parallel circuit and reunites to return to the main branch through the battery: total current supplied by the battery is Isupply = I1 + I2 + … + In
+5D.3 Recognise that the potential difference across each branch of a parallel circuit is the same, as energy is converted to other forms
+5D.4 Recognise and calculate that equivalent resistance in a parallel circuit is 1/R_equivalent = 1/R₁ + 1/R₂ + … + 1/R_n
+5D.5 Use I–V graphs of individual components to predict the equivalent resistance of those components in series and in parallel
+5E.1 Calculate power as the rate of energy transfer (P = E/t) in a simple circuit
+5E.2 Calculate power from P = VI supplied and consumed in a simple circuit; use alternative formulas P = I²R and P = V²/R
+5E.3 Calculate the power supplied to loads in series and in parallel
+5E.4 Explain the advantages and disadvantages of series and parallel circuits, in particular relating to household circuits
+6A.1 Recognise the way a diode behaves in a circuit and relate this to its I–V characteristic (graph)
+6A.2 Recognise the way an LED behaves in a circuit and relate this to its I–V characteristic (graph); compare this to the characteristic for a diode, and relate it to the uses for each
+6A.3 Recognise a variable resistor (or potentiometer) as a long high-resistance wire of which a selected section is used; apply this to use in a volume control or dimmer, or in a circuit where current is to be varied
+6A.4 Recognise the way an LDR behaves in a circuit and relate this to its resistance vs light level graph
+6A.5 Recognise the way a thermistor behaves in a circuit and relate this to its resistance vs temperature graph
+6A.6 Calculate the potential difference output of a potential divider given the ratio of resistances used and the supply potential difference
+6A.7 Predict and analyse the behaviour of potential divider circuits using resistors, LDRs, thermistors, and LEDs; understand some of the uses for these non-ohmic components
+6A.8 Predict and analyse the behaviour of other components in a circuit where variation is created using potentiometers, diodes, LEDs and switches
+6B.1 Re-draw a picture of a circuit as the equivalent circuit diagram for series, parallel and complex
+6B.2 Identify household electrical systems as mostly parallel circuits, with AC supplied in Australia at 230 V 50 Hz
+6B.3 Calculate the power and energy supplied to household appliances in a parallel circuit
+6B.4 Justify the use of series or parallel circuits for household circuits using the characteristics of each type of circuit
+6B.5 Consider the energy used in a household (and other applications) and apply the kilowatt-hour (kW h) as a unit of energy; for example, as it relates to cost and to battery storage
+6C.1 Describe the causes, effects and first aid treatment of electric shock
+6C.2 Identify and recall the approximate danger thresholds for current and duration passing through a human body
+6C.3 Recall that the mains supply in Australia is 230 V 50 Hz; recognise the need for safety devices such as fuses, switches and circuit breakers to make a circuit safe
+6C.4 Recognise the Australian standard three-pin plug with active, neutral and earth connections; relate this to a model of an AC circuit compared with DC
+6C.5 Understand the earth connection as a low-resistance path to 0 V, hence as a safety connection; also as a zero of potential; recall the conditions under which double-insulated devices do not require an earth connection
+6C.6 Describe the operation of these safety devices in Australia: switch, fuse, circuit breaker, residual current device (RCD)
